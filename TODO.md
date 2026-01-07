@@ -1,0 +1,3 @@
+- [x] Update barang_masuk_page.dart: Replace DropdownButtonFormField for barang and supplier with custom TextField + Dialog implementation
+- [x] Update barang_keluar_page.dart: Replace DropdownButtonFormField for barang with custom TextField + Dialog implementation
+- [x] Test the changes on web to ensure dropdowns work
